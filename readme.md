@@ -60,7 +60,7 @@ Adding a business handler to either of these folders, will add four files
 - **MyService.Output.cs**: Copy model as in endpoint
 
 > The default injected database service in **MyService.cs** is read/write you can switch it to read only using **Ctrl+Space**.
-![alt text](media/alt_text_6.png)
+> ![alt text](media/alt_text_6.png)
 
 ### WebApi
 
